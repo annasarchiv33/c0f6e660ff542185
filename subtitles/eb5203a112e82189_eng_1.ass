@@ -1,0 +1,280 @@
+[Script Info]
+Title: Default Aegisub file
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Sign_Basic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:02:49.85,0:02:54.27,Main,Achoo,0,0,0,,Each star in the sky is a little baby.
+Dialogue: 0,0:02:54.27,0:02:57.16,Main,Achoo,0,0,0,,They each choose their own mama and papa.
+Dialogue: 0,0:02:57.85,0:03:00.97,Main,Achoo,0,0,0,,They come from the sky \Nto be by their parents' side.
+Dialogue: 0,0:03:00.97,0:03:02.14,Main,Little Johnny,0,0,0,,What about me?
+Dialogue: 0,0:03:02.14,0:03:04.00,Main,Little Johnny,0,0,0,,Was I a star in the sky too?
+Dialogue: 0,0:03:04.63,0:03:05.86,Main,Achoo,0,0,0,,Of course.
+Dialogue: 0,0:03:06.41,0:03:08.50,Main,Achoo,0,0,0,,You chose Papa and Mama,
+Dialogue: 0,0:03:08.50,0:03:10.17,Main,Achoo,0,0,0,,and that's how we became a family.
+Dialogue: 0,0:03:11.17,0:03:13.53,Main,Achoo,0,0,0,,So Mama is very grateful to you.
+Dialogue: 0,0:03:13.53,0:03:16.62,Main,Little Johnny,0,0,0,,Grateful to me? Why?
+Dialogue: 0,0:03:16.62,0:03:20.77,Main,Achoo,0,0,0,,For coming into this world \Nand becoming my child.
+Dialogue: 0,0:03:20.77,0:03:23.57,Main,Little Johnny,0,0,0,,Huh? I still don't really get it...
+Dialogue: 0,0:03:24.13,0:03:26.83,Main,Sheng,0,0,0,,All right, let your mom rest for a bit.
+Dialogue: 0,0:03:26.83,0:03:28.33,Main,Sheng,0,0,0,,Go play on your own.
+Dialogue: 0,0:03:28.33,0:03:29.87,Main,Little Johnny,0,0,0,,Come play with me, Papa!
+Dialogue: 0,0:03:29.87,0:03:31.43,Main,Little Johnny,0,0,0,,I want to play with the boomerang!
+Dialogue: 0,0:03:31.43,0:03:32.87,Main,Sheng,0,0,0,,All right, all right.
+Dialogue: 0,0:03:37.62,0:03:40.60,Main,Achoo,0,0,0,,Little Johnny, don't bother \NPapa when he's on the phone.
+Dialogue: 0,0:03:40.60,0:03:43.04,Main,Achoo,0,0,0,,Let Mama tell you another story.
+Dialogue: 0,0:03:43.79,0:03:44.83,Main,Little Johnny,0,0,0,,Okay.
+Dialogue: 0,0:03:47.85,0:03:49.84,Main,Sheng,0,0,0,,Yes, Mr. Shand. I understand.
+Dialogue: 0,0:03:52.08,0:03:53.51,Main,Sheng,0,0,0,,Yes. I will investigate.
+Dialogue: 0,0:03:58.32,0:03:59.91,Main,Doctor,0,0,0,,Hurry, we must perform CPR!
+Dialogue: 0,0:03:59.91,0:04:00.95,Main,Nurse,0,0,0,,Yes!
+Dialogue: 0,0:04:07.93,0:04:09.85,Main,Sheng,0,0,0,,Little Johnny, how is Mama?
+Dialogue: 0,0:04:10.65,0:04:11.28,Main,Sheng,0,0,0,,Is she all right?
+Dialogue: 0,0:04:11.28,0:04:14.11,Main,Nurse,0,0,0,,Mr. Shand has already sent for the \Nbest medical team. They're on their way.
+Dialogue: 0,0:04:14.11,0:04:17.45,Main,Sheng,0,0,0,,But her condition is deteriorating \Nway faster than we'd anticipated.
+Dialogue: 0,0:04:17.45,0:04:18.49,Main,Sheng,0,0,0,,Allow me.
+Dialogue: 0,0:04:19.66,0:04:21.72,Main,Sheng,0,0,0,,Don't worry. I'm here.
+Dialogue: 0,0:04:28.32,0:04:31.86,Main,Achoo,0,0,0,,Sheng... Is everything going smoothly?
+Dialogue: 0,0:04:31.86,0:04:33.60,Main,Sheng,0,0,0,,Yes. Smoothly.
+Dialogue: 0,0:04:34.35,0:04:38.01,Main,Achoo,0,0,0,,Then... stop looking so distraught...
+Dialogue: 0,0:04:39.08,0:04:41.92,Main,Achoo,0,0,0,,You two have to be happy...
+Dialogue: 0,0:04:41.92,0:04:43.60,Main,Sheng,0,0,0,,It's all three of us.
+Dialogue: 0,0:04:43.60,0:04:45.12,Main,Sheng,0,0,0,,I won't let you go.
+Dialogue: 0,0:04:46.17,0:04:48.27,Main,Achoo,0,0,0,,I don't want to let go, either...
+Dialogue: 0,0:04:48.72,0:04:53.31,Main,Achoo,0,0,0,,But you should take Little Johnny \Nand leave this place.
+Dialogue: 0,0:05:30.48,0:05:33.29,Main,Little Johnny,0,0,0,,Dad, you're still up?
+Dialogue: 0,0:05:45.48,0:05:47.12,Main,Little Johnny,0,0,0,,You little beast!
+Dialogue: 0,0:05:48.81,0:05:50.14,Main,Little Johnny,0,0,0,,Where are you running?!
+Dialogue: 0,0:05:54.58,0:05:55.67,Main,Little Johnny,0,0,0,,Eat this boomerang!
+Dialogue: 0,0:05:58.04,0:06:01.18,Main,Sheng,0,0,0,,Stop it, Little Johnny! \NHe's a baby I brought back from a mission!
+Dialogue: 0,0:06:03.06,0:06:06.53,Main,Little Johnny,0,0,0,,What?! You have another \Nbaby from somewhere else?!
+Dialogue: 0,0:06:06.53,0:06:08.31,Main,Sheng,0,0,0,,No! He doesn't even look the part!
+Dialogue: 0,0:06:09.20,0:06:10.63,Main,Little Johnny,0,0,0,,Then where did he come from?
+Dialogue: 0,0:06:11.21,0:06:13.09,Main,Sheng,0,0,0,,I don't know, either.
+Dialogue: 0,0:06:13.53,0:06:16.74,Main,Sheng,0,0,0,,But I'm certain that he's not \Na creature from our planet.
+Dialogue: 0,0:06:18.40,0:06:20.83,Main,Little Johnny,0,0,0,,Did he fall from the sky?
+Dialogue: 0,0:06:20.83,0:06:21.97,Main,Sheng,0,0,0,,I guess you could say that.
+Dialogue: 0,0:06:22.80,0:06:25.44,Main,Sheng,0,0,0,,An alien spaceship landed in \Na remote area a few days ago.
+Dialogue: 0,0:06:25.44,0:06:27.51,Main,Sheng,0,0,0,,I found him while investigating.
+Dialogue: 0,0:06:28.65,0:06:29.83,Main,Little Johnny,0,0,0,,Just him?
+Dialogue: 0,0:06:30.56,0:06:32.38,Main,Sheng,0,0,0,,He's the only one I found.
+Dialogue: 0,0:06:32.38,0:06:36.56,Main,Sheng,0,0,0,,I was afraid he'd be studied or \Neven hurt if he was discovered by others,
+Dialogue: 0,0:06:36.56,0:06:37.60,Main,Sheng,0,0,0,,so I brought him home.
+Dialogue: 0,0:06:49.93,0:06:51.81,Main,Little Johnny,0,0,0,,I know who he is and where he's from!
+Dialogue: 0,0:06:51.81,0:06:52.85,Main,Sheng,0,0,0,,Huh?
+Dialogue: 0,0:06:53.81,0:06:55.73,Main,Little Johnny,0,0,0,,He's my son!
+Dialogue: 0,0:06:56.15,0:06:56.85,Main,Sheng,0,0,0,,Huh?
+Dialogue: 0,0:06:56.85,0:06:58.36,Main,Little Johnny,0,0,0,,That's what Mama told me!
+Dialogue: 0,0:06:58.36,0:07:02.20,Main,Little Johnny,0,0,0,,Little babies come from the sky \Nto be by their parents' side.
+Dialogue: 0,0:07:02.20,0:07:04.53,Main,Little Johnny,0,0,0,,So that must be it!
+Dialogue: 0,0:07:04.53,0:07:06.70,Main,Little Johnny,0,0,0,,If you look closely, \Nwe do resemble each other!
+Dialogue: 0,0:07:08.76,0:07:09.96,Main,Little Johnny,0,0,0,,My name is Little Johnny.
+Dialogue: 0,0:07:09.96,0:07:12.87,Main,Little Johnny,0,0,0,,Let's give you a name... Big Johnny!
+Dialogue: 0,0:07:12.87,0:07:16.09,Main,Little Johnny,0,0,0,,Son, let me show you around your new home!
+Dialogue: 0,0:07:21.01,0:07:24.67,Main,Little Johnny,0,0,0,,Son, your grandma told me that \Ndrinking milk helps you grow.
+Dialogue: 0,0:07:24.67,0:07:26.60,Main,Little Johnny,0,0,0,,Here! Drink this whole thing!
+Dialogue: 0,0:07:31.48,0:07:34.96,Main,Little Johnny,0,0,0,,You're gonna hide in the \Nbackpack and stay quiet.
+Dialogue: 0,0:07:34.96,0:07:37.09,Main,Little Johnny,0,0,0,,Papi and Grandpa are taking \Nyou to our new home.
+Dialogue: 0,0:07:39.94,0:07:41.95,Main,Sheng,0,0,0,,The elevator's here. Come.
+Dialogue: 0,0:07:42.46,0:07:43.65,Main,Little Johnny,0,0,0,,Coming, coming!
+Dialogue: 0,0:07:48.01,0:07:50.99,Main,Vortex,0,0,0,,I didn't think you'd actually leave.
+Dialogue: 0,0:07:53.45,0:07:55.70,Main,Sheng,0,0,0,,Yup. I've made my decision.
+Dialogue: 0,0:07:55.70,0:07:57.51,Main,Vortex,0,0,0,,You won't reconsider?
+Dialogue: 0,0:07:59.30,0:08:00.43,Main,Vortex,0,0,0,,This is your son?
+Dialogue: 0,0:08:00.43,0:08:01.98,Main,Vortex,0,0,0,,It's our first time meeting.
+Dialogue: 0,0:08:03.09,0:08:06.55,Main,Sheng,0,0,0,,You must have {\i1}so{\i0} many things \Nto worry about, now that you're X
+Dialogue: 0,0:08:07.69,0:08:10.95,Main,Vortex,0,0,0,,You're giving up on your \Nhard-earned identity as a hero.
+Dialogue: 0,0:08:10.95,0:08:11.99,Main,Vortex,0,0,0,,Isn't that a shame?
+Dialogue: 0,0:08:12.44,0:08:13.94,Main,Sheng,0,0,0,,What good is being a hero?
+Dialogue: 0,0:08:14.58,0:08:17.63,Main,Sheng,0,0,0,,In the end, I wasn't able to save her.
+Dialogue: 0,0:08:18.94,0:08:24.39,Main,Vortex,0,0,0,,After Downfall, people will never again \Nbe granted powers that surpass the gods.
+Dialogue: 0,0:08:26.61,0:08:28.74,Main,Sheng,0,0,0,,Don't tell me you're worried about me.
+Dialogue: 0,0:08:30.25,0:08:33.55,Main,Sheng,0,0,0,,Rest assured. I value this \Nhard-earned retirement.
+Dialogue: 0,0:08:33.55,0:08:36.00,Italics,Elevator,0,0,0,,Arriving at Hero Tower, bottom floor.
+Dialogue: 0,0:08:36.00,0:08:37.04,Main,Sheng,0,0,0,,Let's go.
+Dialogue: 0,0:08:47.15,0:08:49.55,Main,Little Johnny,0,0,0,,Dad, where are we going?
+Dialogue: 0,0:08:50.40,0:08:52.26,Main,Sheng,0,0,0,,Someplace where no one knows us.
+Dialogue: 0,0:08:57.44,0:09:00.31,Main,Little Johnny,0,0,0,,Hey! Stop that! \NDon't give me a face-washing!
+Dialogue: 0,0:09:14.24,0:09:15.62,Main,Sheng,0,0,0,,This is our new home.
+Dialogue: 0,0:09:19.43,0:09:20.43,Main,Little Johnny,0,0,0,,Eh?
+Dialogue: 0,0:09:20.43,0:09:22.56,Main,Sheng,0,0,0,,Don't just stare. Come on, give me a hand.
+Dialogue: 0,0:09:22.56,0:09:23.60,Main,Little Johnny,0,0,0,,Okay.
+Dialogue: 0,0:09:26.07,0:09:27.21,Main,Little Johnny,0,0,0,,Son, watch closely!
+Dialogue: 0,0:09:27.21,0:09:31.01,Main,Little Johnny,0,0,0,,First, you get the water, \Nthen, you do this...
+Dialogue: 0,0:09:31.01,0:09:33.83,Main,Little Johnny,0,0,0,,Make sure you clean each \Nplank of the flooring!
+Dialogue: 0,0:09:37.97,0:09:39.98,Main,Little Johnny,0,0,0,,Got it? Here, you try!
+Dialogue: 0,0:09:40.94,0:09:43.48,Main,Little Johnny,0,0,0,,You dummy! That water's for \Ncleaning, not for drinking!
+Dialogue: 0,0:09:48.91,0:09:51.71,Main,Little Johnny,0,0,0,,You... naughty little thing!
+Dialogue: 0,0:09:51.71,0:09:53.48,Main,Little Johnny,0,0,0,,Where do you think you're going?!
+Dialogue: 0,0:09:57.92,0:09:59.29,Main,Sheng,0,0,0,,How's goes the mopp—
+Dialogue: 0,0:10:04.55,0:10:06.14,Main,Little Johnny,0,0,0,,Evil begone, evil begone!
+Dialogue: 0,0:10:06.14,0:10:08.63,Main,Little Johnny,0,0,0,,He's not your grandpa anymore. \NHe's a cursed mop demon!
+Dialogue: 0,0:10:08.63,0:10:12.27,Main,Sheng,0,0,0,,You naughty boy! Where are \Nyou going?! Get over here!
+Dialogue: 0,0:10:08.63,0:10:09.72,Main - Top,Little Johnny,0,0,0,,Evil begone! Evil begone!
+Dialogue: 0,0:10:11.31,0:10:14.56,Main - Top,Little Johnny,0,0,0,,Evil begone! Evil begone!
+Dialogue: 0,0:10:14.56,0:10:17.17,Main,Villager A,0,0,0,,Since when was this house occupied?
+Dialogue: 0,0:10:17.17,0:10:20.37,Main,Villager B,0,0,0,,My word! It's haunted!
+Dialogue: 0,0:10:31.47,0:10:35.37,Main,Villager A,0,0,0,,Such filth! How could anyone \Nrelease that into the water?
+Dialogue: 0,0:10:35.80,0:10:38.57,Main,Villager B,0,0,0,,Such indecency!
+Dialogue: 0,0:10:40.97,0:10:43.86,Main,Villager A,0,0,0,,Evil is about! Let us hurry home!
+Dialogue: 0,0:10:43.86,0:10:47.17,Main,Little Johnny,0,0,0,,My underwear! Stop!
+Dialogue: 0,0:11:15.58,0:11:18.49,Main,Little Johnny,0,0,0,,Mama, Big Johnny is too naughty.
+Dialogue: 0,0:11:18.49,0:11:20.79,Main,Little Johnny,0,0,0,,I wasn't like that when I was younger.
+Dialogue: 0,0:11:20.79,0:11:22.01,Main,Little Johnny,0,0,0,,I didn't make you unhappy.
+Dialogue: 0,0:11:22.01,0:11:24.21,Main,Sheng,0,0,0,,You were much more destructive \Nthan Big Johnny.
+Dialogue: 0,0:11:24.21,0:11:25.45,Main,Sheng,0,0,0,,You made Mom angry quite often.
+Dialogue: 0,0:11:25.45,0:11:27.50,Main,Little Johnny,0,0,0,,Huh? Really?
+Dialogue: 0,0:11:28.09,0:11:31.16,Main,Little Johnny,0,0,0,,But Mama always had a smile on her face.
+Dialogue: 0,0:11:31.16,0:11:33.85,Main,Sheng,0,0,0,,Yes. That's just how your mom was.
+Dialogue: 0,0:11:35.02,0:11:37.00,Main,Sheng,0,0,0,,She deceived us all with a smile.
+Dialogue: 0,0:11:37.00,0:11:38.10,Main,Sheng,0,0,0,,Even me.
+Dialogue: 0,0:11:39.45,0:11:44.17,Main,Sheng,0,0,0,,Your mom used to say that \Nsorrow can't heal wounds,
+Dialogue: 0,0:11:44.17,0:11:45.94,Main,Sheng,0,0,0,,nor miraculously bring back the dead.
+Dialogue: 0,0:11:46.72,0:11:51.55,Main,Sheng,0,0,0,,But it allowed us to remember what our \Nhearts truly valued, truly needed.
+Dialogue: 0,0:11:52.11,0:11:55.31,Main,Sheng,0,0,0,,So when it's time to cry, \Nwe must cry loudly.
+Dialogue: 0,0:11:55.31,0:12:00.47,Main,Sheng,0,0,0,,But after crying, we mustn't forget that \Nwhat makes hope go on is the power of a smile.
+Dialogue: 0,0:12:05.46,0:12:06.50,Main,Little Johnny,0,0,0,,Uagh!
+Dialogue: 0,0:12:10.61,0:12:12.09,Main,Little Johnny,0,0,0,,You naughty boy!
+Dialogue: 0,0:12:12.09,0:12:13.63,Main,Little Johnny,0,0,0,,Spit that out right now!
+Dialogue: 0,0:12:14.40,0:12:16.60,Main,Little Johnny,0,0,0,,That was for your grandma!
+Dialogue: 0,0:12:22.67,0:12:23.77,Main,Little Johnny,0,0,0,,Watch this!
+Dialogue: 0,0:12:23.77,0:12:25.28,Main,Little Johnny,0,0,0,,Invincible wheel of flame!
+Dialogue: 0,0:12:26.99,0:12:28.03,Main,Little Johnny,0,0,0,,Go again!
+Dialogue: 0,0:12:34.07,0:12:35.64,Main,Willa,0,0,0,,We've caught it, we've caught it!
+Dialogue: 0,0:12:35.64,0:12:37.41,Main,Willa,0,0,0,,This must be the evil thing \Nthe adults mentioned!
+Dialogue: 0,0:12:38.19,0:12:39.17,Main,Willa,0,0,0,,What is this thing?
+Dialogue: 0,0:12:39.17,0:12:40.55,Main - Top,Little Johnny,0,0,0,,What are you guys doing?!
+Dialogue: 0,0:12:39.17,0:12:40.55,Main,Chaya,0,0,0,,A white cat?
+Dialogue: 0,0:12:40.55,0:12:41.83,Main,Nattapong,0,0,0,,Careful!
+Dialogue: 0,0:12:43.84,0:12:45.69,Main,Little Johnny,0,0,0,,That's my son! Don't you touch him!
+Dialogue: 0,0:12:45.69,0:12:47.04,Main,Willa,0,0,0,,Huh? What's he talking about?
+Dialogue: 0,0:12:47.04,0:12:48.71,Main,Nattapong,0,0,0,,He said that's his son.
+Dialogue: 0,0:12:49.89,0:12:52.10,Main,Willa,0,0,0,,What, is he crazy?
+Dialogue: 0,0:12:52.10,0:12:55.17,Main,Chaya,0,0,0,,Don't talk to him. \NI heard they're from the city.
+Dialogue: 0,0:12:55.17,0:12:58.13,Main,Chaya,0,0,0,,The adults all said that city people \Nhave problems. They're sick in the head.
+Dialogue: 0,0:12:58.13,0:12:59.23,Main,Little Johnny,0,0,0,,You're the ones who are sick.
+Dialogue: 0,0:12:59.23,0:13:01.44,Main,Little Johnny,0,0,0,,Big Johnny is my son! Don't come near us!
+Dialogue: 0,0:13:02.24,0:13:04.79,Main,Willa,0,0,0,,I think you've been possessed \Nby this evil being.
+Dialogue: 0,0:13:06.72,0:13:08.56,Main,Little Johnny,0,0,0,,Don't come near us! Get lost!
+Dialogue: 0,0:13:11.39,0:13:12.43,Main,Willa,0,0,0,,Now!
+Dialogue: 0,0:13:27.49,0:13:29.26,Main,Willa,0,0,0,,Hey! You bunch of scaredy-cats!
+Dialogue: 0,0:13:29.26,0:13:31.00,Main,Willa,0,0,0,,Isn't this just a regular little...
+Dialogue: 0,0:13:31.00,0:13:32.71,Main,Willa,0,0,0,,little... animal...?
+Dialogue: 0,0:13:33.91,0:13:35.55,Main,Willa,0,0,0,,Wait for me!
+Dialogue: 0,0:13:36.29,0:13:37.67,Main,Willa,0,0,0,,Wait for me!
+Dialogue: 0,0:13:50.33,0:13:52.70,Main,Little Johnny,0,0,0,,Son! You're amazing!
+Dialogue: 0,0:13:52.70,0:13:54.20,Main,Little Johnny,0,0,0,,I'm going to nurture and train you!
+Dialogue: 0,0:13:54.20,0:13:57.11,Main,Little Johnny,0,0,0,,You're going to become a big hero, \Njust like your grandpa!
+Dialogue: 0,0:14:37.35,0:14:38.88,Main,Sheng,0,0,0,,How old are you?
+Dialogue: 0,0:14:38.88,0:14:41.11,Main,Sheng,0,0,0,,You're not being a good \Nrole model as a father.
+Dialogue: 0,0:14:41.11,0:14:44.22,Main,Sheng,0,0,0,,Big Johnny's bad habit of inhaling \Nhis food must've come from you.
+Dialogue: 0,0:14:44.22,0:14:46.66,Main,Little Johnny,0,0,0,,That's because your cooking \Nis just too good, Dad.
+Dialogue: 0,0:14:46.66,0:14:48.63,Main,Little Johnny,0,0,0,,Right, son?
+Dialogue: 0,0:14:50.90,0:14:53.04,Main,Little Johnny,0,0,0,,Huh? Who's there?
+Dialogue: 0,0:14:53.04,0:14:54.54,Main,Sheng,0,0,0,,I'll get it.
+Dialogue: 0,0:14:55.46,0:14:59.65,Main,Sheng,0,0,0,,Little Johnny, you and Big Johnny \Nclear the table and do the dishes.
+Dialogue: 0,0:14:59.65,0:15:00.70,Main,Little Johnny,0,0,0,,Okay.
+Dialogue: 0,0:15:03.28,0:15:05.43,Main,Sheng,0,0,0,,Coming. Who is it?
+Dialogue: 0,0:15:08.58,0:15:10.07,Main,Vortex,0,0,0,,It's been a while.
+Dialogue: 0,0:15:14.97,0:15:16.71,Main,Sheng,0,0,0,,Now, what brought you here?
+Dialogue: 0,0:15:18.10,0:15:19.61,Main,Vortex,0,0,0,,It's been three years.
+Dialogue: 0,0:15:19.61,0:15:21.28,Main,Vortex,0,0,0,,How's life in the mountains?
+Dialogue: 0,0:15:23.37,0:15:28.13,Main,Sheng,0,0,0,,Great. So great that I've already \Nforgotten all about the past.
+Dialogue: 0,0:15:29.21,0:15:30.86,Main,Vortex,0,0,0,,You're being too sensitive.
+Dialogue: 0,0:15:30.86,0:15:33.93,Main,Vortex,0,0,0,,I'm not here to test you. Relax.
+Dialogue: 0,0:15:33.93,0:15:37.07,Main,Sheng,0,0,0,,But knowing you, you wouldn't \Nvisit for no reason.
+Dialogue: 0,0:15:37.07,0:15:38.63,Main,Sheng,0,0,0,,Let's not beat around the bush.
+Dialogue: 0,0:15:40.83,0:15:42.96,Main,Vortex,0,0,0,,You know me well, Sheng.
+Dialogue: 0,0:15:47.66,0:15:48.71,Main,Vortex,0,0,0,,I need you.
+Dialogue: 0,0:15:49.30,0:15:51.79,Main,Vortex,0,0,0,,I'm hoping you will come back as a hero.
+Dialogue: 0,0:15:52.49,0:15:56.20,Main,Sheng,0,0,0,,First, you already beat \Nhim in the last tournament.
+Dialogue: 0,0:15:56.20,0:15:58.23,Main,Sheng,0,0,0,,That means you've already \Ndiscovered a way to defeat him.
+Dialogue: 0,0:15:59.08,0:16:01.84,Main,Sheng,0,0,0,,Second, I've been gone for so long.
+Dialogue: 0,0:16:01.84,0:16:04.87,Main,Sheng,0,0,0,,I no longer have the power that I \Nused to have. I can't help you.
+Dialogue: 0,0:16:05.99,0:16:08.68,Main,Vortex,0,0,0,,I know her death affected you greatly,
+Dialogue: 0,0:16:08.68,0:16:11.03,Main,Vortex,0,0,0,,but as long as there is someone \Nwho remembers who you are,
+Dialogue: 0,0:16:11.03,0:16:13.12,Main,Vortex,0,0,0,,then you can still heal \Nanything and everything.
+Dialogue: 0,0:16:13.12,0:16:14.23,Main,Sheng,0,0,0,,Impossible.
+Dialogue: 0,0:16:14.80,0:16:15.84,Main,Sheng,0,0,0,,You know this.
+Dialogue: 0,0:16:16.51,0:16:18.73,Main,Sheng,0,0,0,,If someone doesn't believe in themselves,
+Dialogue: 0,0:16:18.73,0:16:22.60,Main,Sheng,0,0,0,,no matter how many followers they have, \Nit's just a useless pile of numbers.
+Dialogue: 0,0:16:22.60,0:16:25.84,Main,Vortex,0,0,0,,I've always disliked that \Ncomplacent attitude of yours.
+Dialogue: 0,0:16:25.84,0:16:29.36,Main,Vortex,0,0,0,,You have such good qualities, \Nand you're choosing to bury your talents!
+Dialogue: 0,0:16:29.36,0:16:32.98,Main,Sheng,0,0,0,,Are you concerned about me, \Nor are you concerned about yourself?
+Dialogue: 0,0:16:34.54,0:16:39.20,Main,Vortex,0,0,0,,Even if you aren't thinking of yourself, \Nyou should still think of your child.
+Dialogue: 0,0:16:39.90,0:16:41.53,Main,Sheng,0,0,0,,You don't need to threaten me.
+Dialogue: 0,0:16:42.10,0:16:45.61,Main,Sheng,0,0,0,,On the contrary, I am your biggest threat.
+Dialogue: 0,0:16:46.36,0:16:47.40,Main,Sheng,0,0,0,,How about it?
+Dialogue: 0,0:16:47.71,0:16:49.71,Main,Sheng,0,0,0,,Do you need me to heal your wound?
+Dialogue: 0,0:16:51.39,0:16:52.43,Main,Vortex,0,0,0,,No need.
+Dialogue: 0,0:16:53.66,0:16:55.72,Main,Vortex,0,0,0,,Thank you for the tea.
+Dialogue: 0,0:16:55.72,0:16:56.76,Main,Sheng,0,0,0,,Goodbye.
+Dialogue: 0,0:17:03.80,0:17:07.22,Main,Little Johnny,0,0,0,,What do you think Grandpa's \Nrelationship is with that person?
+Dialogue: 0,0:17:09.05,0:17:11.21,Main,Little Johnny,0,0,0,,And who is that person?
+Dialogue: 0,0:17:11.21,0:17:15.56,Main,Willa,0,0,0,,Hey! So your dad used to be a \Nbig hero in the city. Sheng!
+Dialogue: 0,0:17:21.59,0:17:22.84,Main,Little Johnny,0,0,0,,You're finally here!
+Dialogue: 0,0:17:22.84,0:17:24.44,Main,Little Johnny,0,0,0,,Quick, show me the thing!
+Dialogue: 0,0:17:26.95,0:17:29.53,Main,Willa,0,0,0,,I had to shamelessly throw tantrums \Nat my parents to follow them
+Dialogue: 0,0:17:29.53,0:17:31.03,Main,Willa,0,0,0,,to the city and bring this back!
+Dialogue: 0,0:17:31.36,0:17:35.19,Main,Nattapong,0,0,0,,Look! This comic book tells the \Nstory of your dad! So cool!
+Dialogue: 0,0:17:35.19,0:17:38.17,Main,Chaya,0,0,0,,Turns out your dad has the \Npower to heal everything!
+Dialogue: 0,0:17:38.17,0:17:40.47,Main,Chaya,0,0,0,,So how come he didn't \Nheal your mom?
+Dialogue: 0,0:17:40.47,0:17:43.71,Main,Willa,0,0,0,,Hey, hey, hey, watch it! \NDon't talk about that!
+Dialogue: 0,0:17:47.01,0:17:48.30,Main,Little Johnny,0,0,0,,So that's him!
+Dialogue: 0,0:17:48.30,0:17:51.15,Main,Willa,0,0,0,,Hey, show us, too! \NWho are you talking about?
+Dialogue: 0,0:17:51.85,0:17:53.31,Main,Little Johnny,0,0,0,,The one who came to our house today.
+Dialogue: 0,0:17:55.06,0:17:56.10,Main,Little Johnny,0,0,0,,That's him!
+Dialogue: 0,0:17:57.83,0:18:01.23,Main,Chaya,0,0,0,,Whoa! He's the current rank 1 hero!
+Dialogue: 0,0:18:01.23,0:18:03.11,Main,Willa,0,0,0,,Really? Show me!
+Dialogue: 0,0:18:04.41,0:18:06.88,Main,Willa,0,0,0,,He really is! He's the current X!
+Dialogue: 0,0:18:06.88,0:18:10.46,Main,Willa,0,0,0,,X was at your house this \Nafternoon! That's shocking!
+Dialogue: 0,0:18:12.05,0:18:13.93,Main,Willa,0,0,0,,But why do my parents always say that
+Dialogue: 0,0:18:13.93,0:18:17.04,Main,Willa,0,0,0,,you city heroes are evil \Nbeings that bring bad luck?
+Dialogue: 0,0:18:17.94,0:18:19.20,Main,Little Johnny,0,0,0,,Let's go, Big Johnny.
+Dialogue: 0,0:18:19.20,0:18:21.52,Main,Willa,0,0,0,,Huh? Why are you leaving so suddenly?
+Dialogue: 0,0:18:38.17,0:18:39.21,Main,Little Johnny,0,0,0,,Huh?
+Dialogue: 0,0:18:41.25,0:18:44.03,Italics,Little Johnny,0,0,0,,These are... traces left from a battle!
+Dialogue: 0,0:19:04.21,0:19:05.37,Main,Little Johnny,0,0,0,,Dad!
+Dialogue: 0,0:19:11.03,0:19:14.11,Main,Little Johnny,0,0,0,,Dad... Dad!
+Dialogue: 0,0:19:16.81,0:19:18.63,Main,Little Johnny,0,0,0,,Dad!
+Dialogue: 0,0:19:34.70,0:19:36.36,Main,Little Johnny,0,0,0,,Is it him?
+Dialogue: 0,0:19:36.88,0:19:39.70,Main,Little Johnny,0,0,0,,Did that person do this?!
+Dialogue: 0,0:19:56.10,0:19:58.71,Main,Little Johnny,0,0,0,,I'm going to find out the truth!
+Dialogue: 0,0:19:59.44,0:20:01.88,Main,Little Johnny,0,0,0,,I'm going to avenge you!
+Dialogue: 0,0:20:09.60,0:20:10.64,Main,Little Johnny,0,0,0,,Big Johnny?
+Dialogue: 0,0:20:20.73,0:20:23.04,Main,Little Johnny,0,0,0,,Big Johnny! Stop!
+Dialogue: 0,0:20:45.05,0:20:46.09,Main,Willa,0,0,0,,Is that...
+Dialogue: 0,0:20:46.32,0:20:47.52,Main,Willa,0,0,0,,Big Johnny?!
+Dialogue: 0,0:21:01.56,0:21:05.11,Main,Villager A,0,0,0,,It was that family from the city \Nthat brought the monster here!
+Dialogue: 0,0:21:30.81,0:21:33.02,Main,Villager children,0,0,0,,It's... It's X!
+Dialogue: 0,0:21:33.02,0:21:34.40,Main,Villager children,0,0,0,,It's Hero Vortex!
+Dialogue: 0,0:21:37.61,0:21:39.99,Main,Vortex,0,0,0,,Everything's fine. I am here.
+Dialogue: 0,0:21:40.62,0:21:42.91,Italics,Little Johnny,0,0,0,,It's him! It's him!
+Dialogue: 0,0:21:49.23,0:21:51.16,Main,Vortex,0,0,0,,Ungrateful little thing.
+Dialogue: 0,0:21:51.61,0:21:54.84,Main,Vortex,0,0,0,,Once I subdue you, I'll take you \Nto the Commission for research.
+Dialogue: 0,0:21:55.47,0:21:56.70,Main,Villager A,0,0,0,,Another evil thing has come!
+Dialogue: 0,0:21:56.70,0:22:00.15,Main,Villager A,0,0,0,,Evil begone! Evil begone!
+Dialogue: 0,0:21:57.38,0:21:58.90,Main,Willa,0,0,0,,That's the hero's power!
+Dialogue: 0,0:21:58.90,0:22:01.26,Main,Willa,0,0,0,,He can pull anything into a vortex!
+
+ 
